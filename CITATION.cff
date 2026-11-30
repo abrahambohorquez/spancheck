@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use spancheck, please cite it as below."
+title: "spancheck: risk-scored autowind chains and cleaner relative windings for the spiral fit"
+version: 0.1.0
+date-released: 2026-11-30
+license: Apache-2.0
+repository-code: "https://github.com/abrahambohorquez/spancheck"
+authors:
+  - family-names: Bohorquez
+    given-names: Abraham
+    affiliation: "Universidad de los Andes, Bogotá, Colombia"
+  - family-names: Tabares
+    given-names: Alejandra
+    affiliation: "Universidad de los Andes, Bogotá, Colombia"
+  - family-names: Cortes
+    given-names: Pablo
+    affiliation: "Universidad de los Andes, Bogotá, Colombia"
+keywords:
+  - Vesuvius Challenge
+  - Herculaneum scrolls
+  - spiral fit
+  - winding
