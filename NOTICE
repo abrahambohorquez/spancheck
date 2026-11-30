@@ -1,0 +1,12 @@
+spancheck
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This project builds on the work of Riel St. Amand and the Pattern-Aware Tracing Squad (PATS):
+
+  - autowind (tools/autowind in https://github.com/CanadaApollo6/vesuvius-spiral-chains), Copyright 2026 Riel St. Amand,
+    Apache-2.0. autowind is NOT vendored here: spancheck imports its exporter and validator (`autowind.export`) from a
+    local clone given by the environment variable AUTOWIND_TOOLS or the --autowind-tools option.
+
+  - check_viewer.py and check_viewer_ui.html (tools/check_viewer.py and tools/check_viewer_ui.html of the same
+    repository), Copyright 2026 Riel St. Amand, Apache-2.0. Modified copies are included in spancheck/human/viewer/; the
+    changes are listed in spancheck/human/viewer/NOTICE, together with the original license text.

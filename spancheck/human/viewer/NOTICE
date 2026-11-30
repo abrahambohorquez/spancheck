@@ -1,0 +1,20 @@
+check_viewer.py and check_viewer_ui.html in this folder are modified copies of tools/check_viewer.py and
+tools/check_viewer_ui.html from vesuvius-spiral-chains (https://github.com/CanadaApollo6/vesuvius-spiral-chains,
+commit a17879a), Copyright 2026 Riel St. Amand, licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Changes (2026-11-23):
+  - "span" items: A and B are several chain steps apart (default 8). The UI takes multi-digit answers for them
+    (type the number, then Enter); single steps keep the one-key answers.
+  - The crop widens to fit long spans (W >= L + 64 voxels).
+  - CT reads: the axial planes and the ray-z plane are fetched as separate blocks, and the ray-z block reads only
+    the chunk columns its points touch (the original read the whole bounding box). Span items skip the 2.4 um
+    ray-z plane (the 2.4 um axial view is kept) to limit transfer.
+  - The PHercParis4 crop cache lives next to this folder (../cache_paris4).
+  - The item kind is passed to the browser and written to the answer log.
+
+Changes for the spancheck package:
+  - REPO (crop caches and queue-relative files) is the working directory, or $SPANCHECK_WORKDIR, instead of the folder
+    above the script; the file lives in the spancheck.viewer package (python -m spancheck.viewer).
+
+No scroll data is included here. Crops rendered into ../cache_paris4 are derived from Vesuvius Challenge open data
+(CC BY-NC 4.0) and from PHercParis4, which carries a publication reservation until 2027-06-25: keep them local.

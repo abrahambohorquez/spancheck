@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spancheck"
+version = "0.1.0"
+description = "Risk-scored autowind chains, human span verification and relative-winding export for Herculaneum scrolls"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Abraham Bohorquez" }, { name = "Alejandra Tabares" }, { name = "Pablo Cortes" }]
+dependencies = [
+    "numpy",
+    "scipy",
+    "ortools",
+    "highspy",
+    "scikit-image",
+    "zarr",
+    "s3fs",
+    "pillow",
+]
+
+[project.scripts]
+spancheck = "spancheck.cli:main"
+
+[tool.setuptools]
+packages = ["spancheck", "spancheck.human", "spancheck.human.viewer"]
+
+[tool.setuptools.package-data]
+spancheck = ["calibration/*.json"]
+"spancheck.human.viewer" = ["check_viewer_ui.html", "LICENSE", "NOTICE"]
